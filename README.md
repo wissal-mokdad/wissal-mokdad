@@ -15,4 +15,6 @@
 
 - 🛒 [EStore](https://github.com/wissal-mokdad/estore-fullstack) — Plateforme e-commerce full stack (Spring Boot + React)
 - 🎓 EduCRM — Système de gestion pour PFE (microservices)
+  ## 📫 Contact
+- LinkedIn : https://www.linkedin.com/in/wissal-mokdad
 
